@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Node / React
+node_modules/
+frontend/build/
+.DS_Store
+*.log
+
+# Accidental stub lockfile in backend
+backend/package-lock.json
+
+# Training dataset (download separately from Kaggle)
+training/train/
+training/test/
+
+# Large generated model/feature artifacts (>100 MB GitHub limit)
+backend/model.h5
+training/features_mobilenetv2.npz
+
+# Environment variables
+.env
+.env.local
